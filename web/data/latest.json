@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T11:04:58+00:00",
+  "generated_at": "2026-12-12T11:25:09+00:00",
   "currency": "EUR",
   "fx": {
-    "usd_eur": 1.0836584255989934,
-    "gbp_eur": 1.1956000328063965,
-    "dkk_eur": 0.133650004863739,
-    "jpy_eur": 0.00572500005364418
+    "usd_eur": 1.076194583379759,
+    "gbp_eur": 1.1993199586868286,
+    "dkk_eur": 0.1337680071592331,
+    "jpy_eur": 0.005748999770730734
   },
   "track_b": null,
   "track_a": {
@@ -108,9 +108,9 @@
       "entry_price_usd": 450.76,
       "benchmark": "ACWI",
       "status": "open",
-      "return_pct": -0.34168961257792396,
-      "benchmark_return_pct": -0.04501816284431692,
-      "last_price": 296.739990234375
+      "return_pct": -0.3258274588507465,
+      "benchmark_return_pct": -0.043453117493921556,
+      "last_price": 303.8900146484375
     }
   ]
 }
