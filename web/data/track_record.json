@@ -6,8 +6,8 @@
     "entry_price_usd": 450.76,
     "benchmark": "ACWI",
     "status": "open",
-    "return_pct": -0.187039639260291,
-    "benchmark_return_pct": -0.014252579834463375,
-    "last_price": 366.45001220703125
+    "return_pct": null,
+    "benchmark_return_pct": null,
+    "last_price": null
   }
 ]
